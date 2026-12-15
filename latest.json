@@ -1,8 +1,8 @@
 {
-  "version": "1.6.0",
-  "fecha": "2026-11-28",
-  "descarga": "https://github.com/Sleepy3145/kiru-actualizaciones/releases/download/v1.6.0O/Kiru-Setup-1.6.0.exe",
+  "version": "1.6.1",
+  "fecha": "2026-12-15",
+  "descarga": "https://github.com/Sleepy3145/kiru-actualizaciones/releases/download/v1.6.1/Kiru-Setup-1.6.1.exe",
   "novedades": [
-    "Cambios en el codigo"
+    "registro de evolucion y proximas visitas"
   ]
 }
