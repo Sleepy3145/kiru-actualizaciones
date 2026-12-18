@@ -1,8 +1,9 @@
 {
-  "version": "1.6.1",
-  "fecha": "2026-12-15",
-  "descarga": "https://github.com/Sleepy3145/kiru-actualizaciones/releases/download/v1.6.1/Kiru-Setup-1.6.1.exe",
+  "version": "1.6.2",
+  "fecha": "2026-12-18",
+  "descarga": "https://github.com/Sleepy3145/kiru-actualizaciones/releases/download/v1.6.2/Kiru-Setup-1.6.2.exe",
   "novedades": [
-    "registro de evolucion y proximas visitas"
+    "Clave temporal: ahora se puede extender la prueba o usar Kiru con plan mensual",
+    "Aviso 5 días antes de que venza la clave"
   ]
 }
