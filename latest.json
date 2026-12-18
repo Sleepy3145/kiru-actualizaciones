@@ -1,9 +1,10 @@
 {
-  "version": "1.6.2",
+  "version": "1.7.0",
   "fecha": "2026-12-18",
-  "descarga": "https://github.com/Sleepy3145/kiru-actualizaciones/releases/download/v1.6.2/Kiru-Setup-1.6.2.exe",
+  "descarga": "https://github.com/Sleepy3145/kiru-actualizaciones/releases/download/v1.7.0/Kiru-Setup-1.7.0.exe",
   "novedades": [
-    "Clave temporal: ahora se puede extender la prueba o usar Kiru con plan mensual",
-    "Aviso 5 días antes de que venza la clave"
+    "Kiru Móvil: pacientes y citas en el celular, aunque la PC esté apagada (complemento opcional, 7 días de prueba)",
+    "Ajustes → Equipos móviles: vincular celulares con código QR y desvincularlos",
+    "Citas: avisos de Kiru Móvil para reagendar o unir pacientes repetidos"
   ]
 }
