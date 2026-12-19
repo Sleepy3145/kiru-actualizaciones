@@ -1,10 +1,10 @@
 {
-  "version": "1.7.0",
-  "fecha": "2026-12-18",
-  "descarga": "https://github.com/Sleepy3145/kiru-actualizaciones/releases/download/v1.7.0/Kiru-Setup-1.7.0.exe",
+  "version": "1.8.0",
+  "fecha": "2026-12-19",
+  "descarga": "https://github.com/Sleepy3145/kiru-actualizaciones/releases/download/v1.8.0/Kiru-Setup-1.8.0.exe",
   "novedades": [
-    "Kiru Móvil: pacientes y citas en el celular, aunque la PC esté apagada (complemento opcional, 7 días de prueba)",
-    "Ajustes → Equipos móviles: vincular celulares con código QR y desvincularlos",
-    "Citas: avisos de Kiru Móvil para reagendar o unir pacientes repetidos"
+    "Formulario por internet: envía el formulario del paciente por WhatsApp y lo llena desde su casa, aunque la PC esté apagada (se activa en Ajustes)",
+    "Los datos del formulario viajan cifrados de extremo a extremo y se borran de la nube al llegar",
+    "El formulario por el wifi del consultorio sigue disponible, como siempre"
   ]
 }
