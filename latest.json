@@ -1,10 +1,11 @@
 {
-  "version": "1.8.0",
-  "fecha": "2026-12-19",
-  "descarga": "https://github.com/Sleepy3145/kiru-actualizaciones/releases/download/v1.8.0/Kiru-Setup-1.8.0.exe",
+  "version": "1.8.1",
+  "fecha": "2026-12-21",
+  "descarga": "https://github.com/Sleepy3145/kiru-actualizaciones/releases/download/v1.8.1/Kiru-Setup-1.8.1.exe",
   "novedades": [
-    "Formulario por internet: envía el formulario del paciente por WhatsApp y lo llena desde su casa, aunque la PC esté apagada (se activa en Ajustes)",
-    "Los datos del formulario viajan cifrados de extremo a extremo y se borran de la nube al llegar",
-    "El formulario por el wifi del consultorio sigue disponible, como siempre"
+    "La búsqueda de pacientes encuentra el teléfono como lo escribes: 0998…",
+    "Kiru Móvil: sincronización más segura, no se pierden cambios si se corta el wifi o se edita mientras se envía",
+    "Kiru Móvil: si restauras un respaldo, el celular se vuelve a vincular sin perder lo pendiente",
+    "Kiru Móvil: al vincular un celular, la PC muestra la dirección y el código por si no se puede escanear"
   ]
 }
