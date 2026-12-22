@@ -1,11 +1,9 @@
 {
-  "version": "1.8.2",
+  "version": "1.8.3",
   "fecha": "2026-12-21",
-  "descarga": "https://github.com/Sleepy3145/kiru-actualizaciones/releases/download/v1.8.2/Kiru-Setup-1.8.2.exe",
+  "descarga": "https://github.com/Sleepy3145/kiru-actualizaciones/releases/download/v1.8.3/Kiru-Setup-1.8.3.exe",
   "novedades": [
-    "Formulario por internet: puedes cerrar y volver a abrir la ventana sin perder el formulario que envió el paciente",
-    "Respaldos más seguros: si un archivo no se puede copiar, el respaldo sigue con los demás y lo reintenta",
-    "Aviso en Inicio si el respaldo falla o queda incompleto",
-    "Al renovar una clave temporal, el formulario por internet sigue funcionando sin cortes"
+    "El consentimiento del paciente informa sobre los celulares del consultorio y el formulario por internet",
+    "Los formularios por internet enviados antes de actualizar Kiru ya no se pierden"
   ]
 }
