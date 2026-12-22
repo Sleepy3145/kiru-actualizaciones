@@ -1,11 +1,11 @@
 {
-  "version": "1.8.1",
+  "version": "1.8.2",
   "fecha": "2026-12-21",
-  "descarga": "https://github.com/Sleepy3145/kiru-actualizaciones/releases/download/v1.8.1/Kiru-Setup-1.8.1.exe",
+  "descarga": "https://github.com/Sleepy3145/kiru-actualizaciones/releases/download/v1.8.2/Kiru-Setup-1.8.2.exe",
   "novedades": [
-    "La búsqueda de pacientes encuentra el teléfono como lo escribes: 0998…",
-    "Kiru Móvil: sincronización más segura, no se pierden cambios si se corta el wifi o se edita mientras se envía",
-    "Kiru Móvil: si restauras un respaldo, el celular se vuelve a vincular sin perder lo pendiente",
-    "Kiru Móvil: al vincular un celular, la PC muestra la dirección y el código por si no se puede escanear"
+    "Formulario por internet: puedes cerrar y volver a abrir la ventana sin perder el formulario que envió el paciente",
+    "Respaldos más seguros: si un archivo no se puede copiar, el respaldo sigue con los demás y lo reintenta",
+    "Aviso en Inicio si el respaldo falla o queda incompleto",
+    "Al renovar una clave temporal, el formulario por internet sigue funcionando sin cortes"
   ]
 }
